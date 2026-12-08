@@ -299,15 +299,15 @@ const art = index => embeddedArt[index];
 // Use type: "Event" or "Installation", date: "YYYY-MM-DD", location and summary.
 // The same list powers the front-page feed, newest first. Each slide takes src, alt and caption.
 const worksData = [
-  { title: "Afterimage", type: "Installation study", year: "2026", location: "Demo · Room A", slides: [
+  { title: "Inkonst (Malmö, SE) x YARD (2027-07-15)", type: "Event", date: "2027-07-15", slides: [
     { src: () => art(0), alt: "A fan of violet light spreading through a dark room", caption: "Violet fan study" },
     { src: () => art(3), alt: "A pale beam widening through haze", caption: "Diffusion study" }
   ] },
-  { title: "Fault Line", type: "Projection study", year: "2025", location: "Demo · Room B", slides: [
+  { title: "Rosendal Garden Party (Stockholm, SE) (2026-06-08)", type: "Event", date: "2026-06-08", slides: [
     { src: () => art(1), alt: "A suspended sheet of red light", caption: "Red projection plane" },
     { src: () => art(0), alt: "Violet rays stretching into darkness", caption: "Alternate light angle" }
   ] },
-  { title: "Cold Field", type: "Light study", year: "2024", location: "Demo · Room C", slides: [
+  { title: "Norbergsfestivalen / Bassani w. Eterbrus stage (Norberg, SE) (2026-08-14)", type: "Event", date: "2026-08-14", slides: [
     { src: () => art(2), alt: "Cyan rays fanning out near the floor", caption: "Low-angle beam study" },
     { src: () => art(3), alt: "White rays suspended in darkness", caption: "White-light variation" }
   ] }
@@ -361,7 +361,7 @@ function renderProject(work) {
   applyImage(image, work.slides[0]);
   cover.append(image);
   const copy = element("span", "", "project-card-copy");
-  const meta = [work.type, work.date || work.year, work.location].filter(Boolean).join(" / ");
+  const meta = [work.type, work.location ? (work.date || work.year) : work.year, work.location].filter(Boolean).join(" / ");
   const title = element("span", work.title, "card-title");
   copy.append(element("span", meta, "project-card-meta"), title,
     element("span", work.summary || work.slides[0].caption, "project-card-summary"),
