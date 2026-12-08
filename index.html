@@ -149,16 +149,6 @@ footer a:focus-visible { color: var(--ink); }
 .project--tunnelbanekollen .project-cover img { aspect-ratio: 16 / 9; }
 .project--reko-nord .project-cover img { aspect-ratio: 1348 / 926; }
 .project-card-copy { min-width: 0; padding: 12px 0; }
-.project-card-meta {
-  display: flex;
-  gap: 16px;
-  align-items: baseline;
-  margin: 0 0 clamp(18px, 2.5vw, 34px);
-  color: var(--muted);
-  font-size: .875rem;
-  line-height: 1.4;
-}
-.project-card-meta > span:first-child { font-variant-numeric: tabular-nums; }
 .project-card-copy h2 {
   display: flex;
   align-items: center;
@@ -236,6 +226,8 @@ footer a:focus-visible { color: var(--ink); }
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+.card-details{display:grid;gap:.45rem;color:var(--muted);font-size:.875rem;line-height:1.4}
+.card-label{font-size:.875rem;letter-spacing:normal;color:var(--muted)}
 .card-title{display:block;font-size:clamp(38px,4.8vw,72px);font-weight:430;line-height:1.06;letter-spacing:-.055em;margin:0 0 20px}.viewer .controls[hidden]{display:none}body:has(.viewer[open]){overflow:hidden}
 </style>
 </head>
@@ -294,15 +286,15 @@ const art = index => embeddedArt[index];
 // Use type: "Event" or "Installation", date: "YYYY-MM-DD", and location.
 // The same list powers the front-page feed, newest first. Each slide takes src, alt and caption.
 const worksData = [
-  { title: "Inkonst (Malmö, SE) x YARD (2027-07-15)", type: "Event", date: "2027-07-15", slides: [
+  { title: "Inkonst × YARD", type: "Event", location: "Malmö, SE", date: "2027-07-15", slides: [
     { src: () => art(0), alt: "A fan of violet light spreading through a dark room", caption: "Violet fan study" },
     { src: () => art(3), alt: "A pale beam widening through haze", caption: "Diffusion study" }
   ] },
-  { title: "Rosendal Garden Party (Stockholm, SE) (2026-06-08)", type: "Event", date: "2026-06-08", slides: [
+  { title: "Rosendal Garden Party", type: "Event", location: "Stockholm, SE", date: "2026-06-08", slides: [
     { src: () => art(1), alt: "A suspended sheet of red light", caption: "Red projection plane" },
     { src: () => art(0), alt: "Violet rays stretching into darkness", caption: "Alternate light angle" }
   ] },
-  { title: "Norbergsfestivalen / Bassani w. Eterbrus stage (Norberg, SE) (2026-08-14)", type: "Event", date: "2026-08-14", slides: [
+  { title: "Norbergsfestivalen / Bassani w. Eterbrus stage", type: "Event", location: "Norberg, SE", date: "2026-08-14", slides: [
     { src: () => art(2), alt: "Cyan rays fanning out near the floor", caption: "Low-angle beam study" },
     { src: () => art(3), alt: "White rays suspended in darkness", caption: "White-light variation" }
   ] }
@@ -356,9 +348,15 @@ function renderProject(work) {
   applyImage(image, work.slides[0]);
   cover.append(image);
   const copy = element("span", "", "project-card-copy");
-  const meta = [work.type, work.location ? (work.date || work.year) : work.year, work.location].filter(Boolean).join(" / ");
-  const title = element("span", work.title, "card-title");
-  copy.append(element("span", meta, "project-card-meta"), title,
+  const kind = work.type || "Event";
+  const date = work.date || work.year;
+  const meta = [kind, work.location, date].filter(Boolean).join(" / ");
+  const title = element("span", "", "card-title");
+  title.append(element("span", kind + ": ", "card-label"), work.title);
+  const details = element("span", "", "card-details");
+  if (work.location) details.append(element("span", "Location: " + work.location));
+  if (date) details.append(element("span", "Date: " + date));
+  copy.append(title, details,
     element("span", "View documentation", "project-card-link"));
   opener.append(cover, copy);
   card.append(opener);
