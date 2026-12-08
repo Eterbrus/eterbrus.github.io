@@ -1,7 +1,6 @@
 # Eterbrus
 
 [![Webbplats och eventarkiv](https://img.shields.io/badge/WEBBPLATS-Eventarkiv-e8c86b?style=flat-square&labelColor=111114)](https://eterbrus.github.io)
-[![Kontakt och bokning](https://img.shields.io/badge/KONTAKT-Bokning-c4b5fd?style=flat-square&labelColor=111114)](mailto:contact@eterbrus.com)
 
 ## Admins
 
@@ -17,7 +16,7 @@ Här samlar vi event och installationer med datum, plats och bilddokumentation. 
 
 ## Lägg till ett event eller en installation
 
-Lägg till en post i `worksData` i `index.html`. Nyaste datum visas först. Den första bilden i `slides` blir projektets omslagsbild och hela bildspelet öppnas via **View documentation**.
+Lägg till en post i `worksData` i `index.html`. Nyaste datum visas först. Den första bilden i `slides` blir projektets omslagsbild och hela bildspelet öppnas via **pilen på projektkortet**.
 
 ```js
 {
@@ -35,7 +34,7 @@ Lägg till en post i `worksData` i `index.html`. Nyaste datum visas först. Den 
 }
 ```
 
-Använd `"Installation"` för installationer. Lägg bildfilerna på sökvägarna du anger och inkludera minst en bild per post. Förhandsgranska projektkortet och bildspelet innan du publicerar. Bildrutorna i **Transmissions / Feed** uppdateras separat i `feedData`.
+Använd `"Installation"` för installationer. Lägg bildfilerna på sökvägarna du anger och inkludera minst en bild per post. Förhandsgranska projektkortet och bildspelet innan du publicerar. Markera exempelbilder med `studyImages: true` tills de har ersatts med faktisk dokumentation. Bildrutorna i **Transmissions / Light studies** uppdateras separat i `feedData`.
 
 ## Ett gemensamt arbetsarkiv
 
@@ -63,10 +62,3 @@ Repot är publikt tills vidare (**tänk på det** 🦛).
 * **Håll ihop paketet utåt:** Se till att vi har ett enkelt ställe att skicka folk till (en länk, en reel eller en kort PDF) så att arrangörer och kompisars kompisar direkt fattar vad vi gör och hur man bokar oss.
 * **Bygg vidare på vårt eget nätverk:** Prata med DJs, arrangörer, ljudfolk och lokaler vi redan gillar. Många av de bästa bokningarna kommer via folk man redan hänger eller samarbetar med.
 * **Testa och dela mellan gigen:** Vänta inte på det perfekta stora eventet – filma små experiment, shader-tester eller riggar i repan/studion och lägg ut. Det visar att vi är aktiva och väcker nyfikenhet hos rätt personer
-
-## Kontakt
-
-Bokningar, utställningar, klubbkvällar, installationer eller lösa idéer – mejla [contact@eterbrus.com](mailto:contact@eterbrus.com) eller skriv direkt till oss på sociala medier.
-
-* **Sociala medier:** [Instagram](https://instagram.com/eterbrus) · [Facebook](https://facebook.com)
-* **Personlig kontakt:** [Namn] (`07X-XXX XX XX`) · [Namn] (`07X-XXX XX XX`)
