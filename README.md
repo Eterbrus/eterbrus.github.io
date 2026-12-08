@@ -4,7 +4,10 @@
 [![Kontakt och bokning](https://img.shields.io/badge/KONTAKT-Bokning-c4b5fd?style=flat-square&labelColor=111114)](mailto:contact@eterbrus.com)
 
 ## Admins
-Kiki, Maxi, Bobo
+
+🐈 * **Kiki**
+🐁 * **Maxi** 
+🐀 * **Bobo**
 
 ## Webbplatsen
 
