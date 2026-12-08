@@ -3,7 +3,8 @@
 [![Webbplats och eventarkiv](https://img.shields.io/badge/WEBBPLATS-Eventarkiv-e8c86b?style=flat-square&labelColor=111114)](https://eterbrus.github.io)
 [![Kontakt och bokning](https://img.shields.io/badge/KONTAKT-Bokning-c4b5fd?style=flat-square&labelColor=111114)](mailto:contact@eterbrus.com)
 
-Eterbrus är ett experimentellt ljuskonstkollektiv som arbetar med projektion, laser och livevisuals. Vi kombinerar analog optik, modifierad hårdvara och egenbyggda verktyg för att undersöka vad ljus kan göra med ett rum. En vägg, ett tak eller ett tunt dis kan bli en del av verket.
+## Admins
+Kiki, Maxi, Bobo
 
 ## Webbplatsen
 
