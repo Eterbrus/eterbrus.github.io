@@ -62,5 +62,5 @@ Repot är publikt tills vidare (**tänk på det** 🦛).
 
 Bokningar, utställningar, klubbkvällar, installationer eller lösa idéer – mejla [contact@eterbrus.com](mailto:contact@eterbrus.com) eller skriv direkt till oss på sociala medier.
 
-* **Sociala medier:** [Instagram](https://instagram.com/eterbrus) · [Vimeo / YouTube](https://vimeo.com)
+* **Sociala medier:** [Instagram](https://instagram.com/eterbrus) · [Facebook](https://facebook.com)
 * **Personlig kontakt:** [Namn] (`07X-XXX XX XX`) · [Namn] (`07X-XXX XX XX`)
