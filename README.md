@@ -44,7 +44,7 @@ GitHub-repot kan också vara platsen där vi samlar det vi bygger och lär oss m
 
 Skapa en mapp när det finns något att lägga i den. Börja gärna med en anteckning från senaste riggen eller ett skript någon redan använder. När materialet växer kan vi dela upp det per projekt och lägga till korta README-filer där det behövs. Skriv vad ett skript gör och hur det körs, så att nästa person kan använda det. Git-historiken hjälper oss att följa ändringar och hitta tidigare versioner.
 
-Repot är publikt tills vidare (**tänk på det** 🦛). Inga lösenord, privata saker och ting eller sånt vi inte vill andra sak se. För stora videofiler och råmaterial kan vi använda separat lagring för - ex. 
+Repot är publikt tills vidare (**tänk på det** 🦛). **Inga lösenord, privata saker** och ting eller sånt vi inte vill andra ska se. För stora videofiler och råmaterial kan vi använda separat lagring för - ex. 
 - Dropbox
 - Google Drive
 ... och länka direkt här 🙂
