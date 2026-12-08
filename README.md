@@ -44,17 +44,23 @@ GitHub-repot kan också vara platsen där vi samlar det vi bygger och lär oss m
 
 Skapa en mapp när det finns något att lägga i den. Börja gärna med en anteckning från senaste riggen eller ett skript någon redan använder. När materialet växer kan vi dela upp det per projekt och lägga till korta README-filer där det behövs. Skriv vad ett skript gör och hur det körs, så att nästa person kan använda det. Git-historiken hjälper oss att följa ändringar och hitta tidigare versioner.
 
-Repot är publikt tills vidare (**tänk på det** 🦛). **Inga lösenord, privata saker** och ting eller sånt vi inte vill andra ska se. För stora videofiler och råmaterial kan vi använda separat lagring för - ex. 
+Repot är publikt tills vidare (**tänk på det** 🦛). 
+
+**Inga lösenord, privata saker** och ting eller sånt vi inte vill andra ska se. För stora videofiler och råmaterial kan vi använda separat lagring för - ex. 
 - Dropbox
 - Google Drive
 ... och länka direkt här 🙂
   
-## När arkivet växer
+## När vi får igång projektet och det börjar växa
 
-- Ersätt exempelbilderna med dokumentation från respektive projekt.
-- Lägg till namn på medverkande, samarbetspartner och fotografer när materialet kommer in.
-- Ge kommande event en egen plats när programmet växer.
+* **Säg ja till rätt gratisgig i början:** Välj spelningar och samarbeten där vi får fria händer, bra ljud/rum och chans att testa nya idéer – det ger både rutin och material som betalar sig senare.
+* **Håll ihop paketet utåt:** Se till att vi har ett enkelt ställe att skicka folk till (en länk, en reel eller en kort PDF) så att arrangörer och kompisars kompisar direkt fattar vad vi gör och hur man bokar oss.
+* **Bygg vidare på vårt eget nätverk:** Prata med DJs, arrangörer, ljudfolk och lokaler vi redan gillar. Många av de bästa bokningarna kommer via folk man redan hänger eller samarbetar med.
+* **Testa och dela mellan gigen:** Vänta inte på det perfekta stora eventet – filma små experiment, shader-tester eller riggar i repan/studion och lägg ut. Det visar att vi är aktiva och väcker nyfikenhet hos rätt personer
 
 ## Kontakt
 
-För bokningar, utställningar, klubbkvällar och platsspecifika installationer, mejla [contact@eterbrus.com](mailto:contact@eterbrus.com).
+Bokningar, utställningar, klubbkvällar, installationer eller lösa idéer – mejla [contact@eterbrus.com](mailto:contact@eterbrus.com) eller skriv direkt till oss på sociala medier.
+
+* **Sociala medier:** [Instagram](https://instagram.com/eterbrus) · [Vimeo / YouTube](https://vimeo.com)
+* **Personlig kontakt:** [Namn] (`07X-XXX XX XX`) · [Namn] (`07X-XXX XX XX`)
