@@ -5,9 +5,9 @@
 
 ## Admins
 
-🐈 * **Kiki**
-🐁 * **Maxi** 
-🐀 * **Bobo**
+🐈 **Kiki**
+🐁 **Maxi**
+🐀 **Bobo**
 
 ## Webbplatsen
 
