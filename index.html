@@ -226,9 +226,10 @@ footer a:focus-visible { color: var(--ink); }
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-.card-details{display:grid;gap:.45rem;color:var(--muted);font-size:.875rem;line-height:1.4}
-.card-label{font-size:.875rem;letter-spacing:normal;color:var(--muted)}
-.card-title{display:block;font-size:clamp(38px,4.8vw,72px);font-weight:430;line-height:1.06;letter-spacing:-.055em;margin:0 0 20px}.viewer .controls[hidden]{display:none}body:has(.viewer[open]){overflow:hidden}
+.card-details{display:grid;gap:.45rem;color:#e5d8a6;font-size:.875rem;line-height:1.4}
+.card-label{font-size:.875rem;font-weight:600;letter-spacing:normal;color:#e8c86b}
+.event-label{display:block;margin-bottom:.65rem;line-height:1.4}
+.card-title{display:block;overflow-wrap:anywhere;font-size:clamp(38px,4.8vw,72px);font-weight:430;line-height:1.06;letter-spacing:-.055em;margin:0 0 20px}.viewer .controls[hidden]{display:none}body:has(.viewer[open]){overflow:hidden}
 </style>
 </head>
 <body>
@@ -351,12 +352,16 @@ function renderProject(work) {
   const kind = work.type || "Event";
   const date = work.date || work.year;
   const meta = [kind, work.location, date].filter(Boolean).join(" / ");
-  const title = element("span", "", "card-title");
-  title.append(element("span", kind + ": ", "card-label"), work.title);
+  const label = element("span", kind + ":", "card-label event-label");
+  const title = element("span", work.title, "card-title");
   const details = element("span", "", "card-details");
-  if (work.location) details.append(element("span", "Location: " + work.location));
-  if (date) details.append(element("span", "Date: " + date));
-  copy.append(title, details,
+  for (const [name, value] of [["Location", work.location], ["Date", date]]) {
+    if (!value) continue;
+    const row = element("span");
+    row.append(element("span", name + ":", "card-label"), " " + value);
+    details.append(row);
+  }
+  copy.append(label, title, details,
     element("span", "View documentation", "project-card-link"));
   opener.append(cover, copy);
   card.append(opener);
