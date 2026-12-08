@@ -1,43 +1,57 @@
 # Eterbrus
 
-Eterbrus is an experimental light art collective working with projection, lasers and live visuals. We build with analog optics, modified hardware and custom tools to see how light changes the way a room feels. A wall, a ceiling or a sliver of haze can become part of the work.
+[![Webbplats och eventarkiv](https://img.shields.io/badge/WEBBPLATS-Eventarkiv-e8c86b?style=flat-square&labelColor=111114)](https://eterbrus.github.io)
+[![Kontakt och bokning](https://img.shields.io/badge/KONTAKT-Bokning-c4b5fd?style=flat-square&labelColor=111114)](mailto:contact@eterbrus.com)
 
-[Website and event archive](https://eterbrus.github.io)
+Eterbrus är ett experimentellt ljuskonstkollektiv som arbetar med projektion, laser och livevisuals. Vi kombinerar analog optik, modifierad hårdvara och egenbyggda verktyg för att undersöka vad ljus kan göra med ett rum. En vägg, ett tak eller ett tunt dis kan bli en del av verket.
 
-## This repository
+## Webbplatsen
 
-The website is a public record of Eterbrus events and installations. It brings together dates, locations and visual documentation, with space for upcoming appearances.
+Här samlar vi event och installationer med datum, plats och bilddokumentation. Webbplatsen består av en enda fil, [`index.html`](index.html), med HTML, CSS och JavaScript. Öppna den direkt i webbläsaren för att förhandsgranska ändringar. GitHub Pages publicerar sajten från roten av `main`.
 
-The site lives in [`index.html`](index.html), which contains the HTML, CSS and JavaScript. Open the file in a browser to preview changes locally. GitHub Pages serves the site from the root of `main`.
+## Lägg till ett event eller en installation
 
-## Add an event or installation
-
-In `index.html`, add an entry to `worksData`. The site sorts entries by date, newest first. The first image in `slides` is the project cover, and all images are available under **View documentation**.
+Lägg till en post i `worksData` i `index.html`. Nyaste datum visas först. Den första bilden i `slides` blir projektets omslagsbild och hela bildspelet öppnas via **View documentation**.
 
 ```js
 {
-  title: "Event or installation name",
+  title: "Eventets eller installationens namn",
   type: "Event",
-  location: "Town, SE",
+  location: "Ort, SE",
   date: "YYYY-MM-DD",
   slides: [
     {
-      src: "./media/project-name/cover.webp",
-      alt: "Short description of what is visible in the image",
-      caption: "Image caption and credit where applicable"
+      src: "./media/projektnamn/omslag.webp",
+      alt: "Kort beskrivning av vad bilden visar",
+      caption: "Bildtext och eventuell fotokredit"
     }
   ]
 }
 ```
 
-Use `"Installation"` for installations. Add the image files at the paths you reference and include at least one slide per entry. Preview the card and open its documentation before committing. The **Transmissions / Feed** grid is maintained separately in `feedData`.
+Använd `"Installation"` för installationer. Lägg bildfilerna på sökvägarna du anger och inkludera minst en bild per post. Förhandsgranska projektkortet och bildspelet innan du publicerar. Bildrutorna i **Transmissions / Feed** uppdateras separat i `feedData`.
 
-## As the archive grows
+## Ett gemensamt arbetsarkiv
 
-- Replace the bundled example visuals with documentation from each project.
-- Add artist, collaborator and photographer credits as documentation comes in.
-- Separate upcoming appearances from past work when the programme needs its own space.
+GitHub-repot kan också vara platsen där vi samlar det vi bygger och lär oss mellan eventen. Spara till exempel planering, riggskisser, tekniska anteckningar, bildfiler och skript som kan återanvändas vid nästa installation.
 
-## Contact
+| Mapp | Vad vi kan lägga där |
+| --- | --- |
+| `docs/` | Praktisk information, riggskisser, checklistor och beslut. |
+| `projects/` | Anteckningar, ritningar och lärdomar från enskilda event och installationer. |
+| `media/` | Bilder för sajten, pressmaterial och uppgifter om vem som har tagit bilderna. |
+| `scripts/` | Egna skript för exempelvis projektion, bildbearbetning och andra återkommande arbetsmoment. |
 
-For bookings, exhibitions, club nights and site-specific installations, email [contact@eterbrus.com](mailto:contact@eterbrus.com).
+Skapa en mapp när det finns något att lägga i den. Börja gärna med en anteckning från senaste riggen eller ett skript någon redan använder. När materialet växer kan vi dela upp det per projekt och lägga till korta README-filer där det behövs. Skriv vad ett skript gör och hur det körs, så att nästa person kan använda det. Git-historiken hjälper oss att följa ändringar och hitta tidigare versioner.
+
+Repot är publikt. Lägg intern planering, lösenord och opublicerat material i en privat yta. För stora videofiler och råmaterial kan vi använda separat lagring och länka till det material som får delas.
+
+## När arkivet växer
+
+- Ersätt exempelbilderna med dokumentation från respektive projekt.
+- Lägg till namn på medverkande, samarbetspartner och fotografer när materialet kommer in.
+- Ge kommande event en egen plats när programmet växer.
+
+## Kontakt
+
+För bokningar, utställningar, klubbkvällar och platsspecifika installationer, mejla [contact@eterbrus.com](mailto:contact@eterbrus.com).
